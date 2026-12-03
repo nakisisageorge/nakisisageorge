@@ -1,7 +1,17 @@
 # Skills Matrix — George Nakisisa / GICT Africa
 Evidence from published Hermes portfolio work. Mark with project slug + date when demonstrated.
 
-||||| **AI Code Quality / Anti-Slop / Design Vocabulary** | impeccable-africa-enhanced (2026-11-22) | Signature ||
+|||||| **Agent UI Behaviors / Agent-Ready Component Library** | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| African Accessibility Audit Engineering (5 dimensions: low-bandwidth, offline-first, high-contrast, data-cost, multi-language/RTL) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| African Language Agent Support Engineering (7 languages: Swahili, Luganda, Amharic, Hausa, Yoruba, Zulu, Xhosa) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Enhanced MCP Server Implementation (5 transports: stdio + HTTP + SSE + Streamable + WebSocket, 15+ agent UI orchestration tools) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Benchmark Regression Detection (TypeScript/Vitest + SQLite, 7 categories, 5% threshold) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Interactive Architecture Visualization (React Flow, 8 views) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Comprehensive CI/CD Security Pipeline (npm audit, TruffleHog, SBOM, Semgrep, SLSA) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Agent Bridge Security Hardening (authorization, focus management, ARIA compliance) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Multi-Framework Component Library Engineering (React, Vue, Svelte, Solid, Web Components) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| Agent-Ready UI Component Development (createAgent, WebMCP, agent tools) | ui-sdk-africa-enhanced (2026-11-30) | Signature ||
+|||||| AI Code Quality / Anti-Slop / Design Vocabulary | impeccable-africa-enhanced (2026-11-22) | Signature ||
 ||||| African Design Vocabulary Engineering (20 patterns: Mobile Money, FinTech, Healthcare, Agriculture, Government, SMS/USSD) | impeccable-africa-enhanced (2026-11-22) | Signature ||
 ||||| African Language Clarify Support Engineering (7 languages: Swahili, Luganda, Amharic, Hausa, Yoruba, Zulu, Xhosa) | impeccable-africa-enhanced (2026-11-22) | Signature ||
 ||||| African Accessibility Audit Engineering (5 dimensions: low-bandwidth, offline-first, high-contrast, data-cost, multi-language/RTL) | impeccable-africa-enhanced (2026-11-22) | Signature ||
@@ -45,24 +55,41 @@ Evidence from published Hermes portfolio work. Mark with project slug + date whe
 ||| Sandbox Security Hardening (seccomp, network isolation, audit logging) | cua-africa-enhanced (2026-11-12), cua-enhanced (2026-11-11) | Signature |
 ||| Virtualization Engineering (gVisor, QEMU, Lume, Firecracker) | cua-africa-enhanced (2026-11-12), cua-enhanced (2026-11-11) | Signature |
 
-| Skill | Evidence (repo + date) | Strength |
+|| Skill | Evidence (repo + date) | Strength ||
 |-------|------------------------|----------|
-| General AI Agent Platform / Cross-Platform Assistant | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Polyglot Engineering (TypeScript, Rust, Swift, Kotlin, Python, Go) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Mobile Money Integration (17+ providers: M-Pesa, MTN MoMo, Airtel, Orange, Wave, EcoCash, Paga, Opay, Flutterwave, Chipper Cash, WorldRemit, Paystack, Vodacom, Tigo Pesa, Halopesa, EazzyPay, M-Pawa) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Healthcare Domain Modeling (SHA/NHIF, NHIS, RSSB, private insurers, telemedicine) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Logistics Domain Modeling (Sendy, Kobo360, Lori, DHL, FedEx, GIG) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Agriculture Domain Modeling (M-Farm, Esoko, Apollo, ThriveAgric, Hello Tractor, ACRE Africa, Pula) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Government Services Domain Modeling (KRA iTax, eCitizen, URA, FIRS, GRA, SARS, NTSA, Irembo, Huduma, NIN, Ghana Card) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Language Support (7: Swahili, Luganda, Amharic, Hausa, Yoruba, Zulu, Xhosa) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| African Accessibility Engineering (5 dimensions: low-bandwidth, offline-first, high-contrast, data-cost, multi-language/RTL) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| MCP Server Implementation (5 transports: stdio + HTTP + SSE + Streamable + WebSocket, 15+ orchestration tools) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Benchmark Regression Detection (Rust/Criterion + TypeScript/Vitest + SQLite, 5% threshold) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Interactive Architecture Visualization (React Flow, gateway + skills + channels + nodes + platforms, 8 views) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Comprehensive CI/CD Security Pipeline (cargo-audit, cargo-deny, TruffleHog, SBOM, biome, mutation testing, govulncheck) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Security Hardening (capability tokens, sandboxing, audit logging) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Agent Skill Ecosystem Integration (30+ agent integrations) | openclaw-africa-enhanced (2026-11-23) | Signature |
-| Cross-Platform App Development (Android, iOS, macOS, Linux, Windows, Desktop, Web) | openclaw-africa-enhanced (2026-11-23) | Signature |
+| AI Observability / Evals Platform | langfuse-africa-enhanced (2026-11-28) | Signature |
+| African Language Evaluation Engineering (7 languages: Swahili, Luganda, Amharic, Hausa, Yoruba, Zulu, Xhosa) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| African Domain Evaluation Engineering (5 domains: Mobile Money, Healthcare, Logistics, Agriculture, Government) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Model Context Protocol Server Implementation (5 transports: stdio, HTTP, SSE, Streamable, WebSocket, 17 tools) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Benchmark Regression Detection (7 categories: latency, throughput, memory, accuracy, cost, token_usage, error_rate, 5% threshold, SQLite) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Interactive Architecture Visualization (React Flow, 8 views) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| African PII Redaction Engineering (30+ patterns, 15 countries, 5 strategies) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Compliance Validation Automation (PCI-DSS, NDPR, POPIA, Data Protection Acts) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Comprehensive CI/CD Security Pipeline (cargo-audit, cargo-deny, TruffleHog, SBOM, biome, mutation testing, govulncheck, Semgrep) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Polyglot Engineering (TypeScript, Rust, Go, Python) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| AI Agent Orchestration / MCP | langfuse-africa-enhanced (2026-11-28) | Signature |
+| AI Engineering (Evaluation Framework, Prompt Management, AI Gateway, OpenTelemetry) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| Cybersecurity (Multi-tenant isolation, PII redaction, audit logging, supply chain security) | langfuse-africa-enhanced (2026-11-28) | Signature |
+| African Technology Focus (7 languages, 5 domains, 17+ providers, low-bandwidth patterns) | langfuse-africa-enhanced (2026-11-28) | Signature |
+
+|| Skill | Evidence (repo + date) | Strength ||
+|-------|------------------------|----------|
+| General AI Agent Platform / Cross-Platform Assistant | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Polyglot Engineering (TypeScript, Rust, Swift, Kotlin, Python, Go) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Mobile Money Integration (17+ providers: M-Pesa, MTN MoMo, Airtel, Orange, Wave, EcoCash, Paga, Opay, Flutterwave, Chipper Cash, WorldRemit, Paystack, Vodacom, Tigo Pesa, Halopesa, EazzyPay, M-Pawa) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Healthcare Domain Modeling (SHA/NHIF, NHIS, RSSB, private insurers, telemedicine) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Logistics Domain Modeling (Sendy, Kobo360, Lori, DHL, FedEx, GIG) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Agriculture Domain Modeling (M-Farm, Esoko, Apollo, ThriveAgric, Hello Tractor, ACRE Africa, Pula) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Government Services Domain Modeling (KRA iTax, eCitizen, URA, FIRS, GRA, SARS, NTSA, Irembo, Huduma, NIN, Ghana Card) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Language Support (7: Swahili, Luganda, Amharic, Hausa, Yoruba, Zulu, Xhosa) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| African Accessibility Engineering (5 dimensions: low-bandwidth, offline-first, high-contrast, data-cost, multi-language/RTL) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| MCP Server Implementation (5 transports: stdio + HTTP + SSE + Streamable + WebSocket, 50+ orchestration tools) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Benchmark Regression Detection (Rust/Criterion + TypeScript/Vitest + Python/pytest + Go + SQLite, 5% threshold, 7 categories) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Interactive Architecture Visualization (React Flow, gateway + skills + channels + nodes + platforms, 8 views) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Comprehensive CI/CD Security Pipeline (cargo-audit, cargo-deny, TruffleHog, SBOM, biome, mutation testing, govulncheck, Semgrep) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Security Hardening (capability tokens, sandboxing, audit logging) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Agent Skill Ecosystem Integration (30+ agent integrations) | openclaw-africa-enhanced (2026-11-25) | Signature |
+| Cross-Platform App Development (Android, iOS, macOS, Linux, Windows, Desktop, Web) | openclaw-africa-enhanced (2026-11-25) | Signature |
 | Skill | Evidence (repo + date) | Strength |
 || AI Agent Security / Deterministic Guardrails | openappa-enhanced (2026-11-10) | Signature |
 || African Language PII Sanitization (7 languages) | openappa-enhanced (2026-11-10) | Signature |
